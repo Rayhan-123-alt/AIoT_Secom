@@ -24,11 +24,11 @@
 - [API Documentation](#api-documentation)
 - [License](#license)
 
-## 🎯 Overview
+## Overview
 
 AIoT SECOM Pipeline is an end-to-end industrial IoT data processing system that combines real-time data streaming, machine learning anomaly detection, and predictive analytics. The pipeline processes semiconductor manufacturing sensor data (SECOM dataset) through MQTT messaging, stores it in Supabase, performs LSTM-based anomaly detection and future prediction, then exposes insights through a RESTful API and time-series database.
 
-## ✨ Key Features
+## Key Features
 
 - **Real-time Data Ingestion** - MQTT-based pub/sub architecture for streaming sensor data
 - **Dual Database Architecture** - Time-series (InfluxDB) + Relational (Supabase/PostgreSQL)
@@ -37,7 +37,7 @@ AIoT SECOM Pipeline is an end-to-end industrial IoT data processing system that 
 - **Data Versioning** - Raw, processed, and backup data management
 - **Fault-tolerant Design** - Queue-based buffering, connection retries, graceful degradation
 
-## 🏗️ System Architecture
+## System Architecture
 
 <p align="center">
   <img src="assets/aiot_system_architecture.png" width="1000"/>
@@ -55,7 +55,7 @@ AIoT SECOM Pipeline is an end-to-end industrial IoT data processing system that 
 
 **5. API Server** exposes REST API endpoints for querying predictions, metrics, and analytical results.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 AIoT_Secom/
@@ -85,7 +85,7 @@ AIoT_Secom/
 └── main.py                     # Orchestrator launcher
 ```
 
-## 🧠 Machine Learning Models
+## Machine Learning Models
 
 ### Anomaly Detector (`models/anomaly.py`)
 
@@ -120,7 +120,7 @@ AIoT_Secom/
 - Attention layer captures important temporal dependencies
 - Sliding window buffer maintains efficient real-time inference
 
-## ⚙️ Inference Workflow
+## Inference Workflow
 
 ```
 Sensor Stream
@@ -142,7 +142,7 @@ PCA Transformation
                       Future Feature Prediction
 ```
 
-## ⛃ Database Schema
+## Database Schema
 
 #### Supabase Table Structure
 
@@ -168,7 +168,7 @@ TRUNCATE TABLE secom_stream RESTART IDENTITY;
 > HiveMQ and InfluxDB do not require manual schema creation because all topics, measurements, and metrics are generated dynamically by the application.
 
 
-## 🚀 Getting Started
+## Getting Started
 
 #### 1. Clone Repository
 ```
@@ -391,7 +391,7 @@ services/pipeline.py
 | InfluxDB | Metrics & prediction storage |
 | FastAPI | REST API access |
 
-## 📚 API Documentation
+## API Documentation
 
 | Endpoint | Method | Description |
 |---|---|---|

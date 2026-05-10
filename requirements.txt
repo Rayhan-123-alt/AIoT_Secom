@@ -1,0 +1,26 @@
+# Core
+numpy
+pandas
+python-dotenv
+
+# MQTT
+paho-mqtt
+
+# Database / Storage
+influxdb-client>=1.30.0
+supabase
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Machine Learning
+torch
+scikit-learn
+
+# HTTP (for supabase)
+httpx
+
+# Optional (for type checking / dev)
+# typing-extensions
